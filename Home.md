@@ -1,1 +1,1 @@
-![](https://github.com/simplybethly/Elizabeth-Lee/blob/master/CSCI%20HC%201.pdf)
+![](file:///Users/elizabeth/Documents/CSCI/CSCI%20HC%201.fld/image002.png)![](https://github.com/simplybethly/Elizabeth-Lee/blob/master/CSCI%20HC%201.pdf)
